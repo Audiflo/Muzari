@@ -31,9 +31,7 @@ runs:
         "$BIN" --version
         echo "$(dirname "$BIN")" >> "$GITHUB_PATH"
 
-    - name: Restore Cargo build cache
-      uses: actions/cache@v4
+    - name: Cache Cargo
+      uses: Swatinem/rust-cache@v2
       with:
-        path: crates/symphonia-wasm/target
-        key: wasm-${{ runner.os }}-${{ hashFiles('crates/symphonia-wasm/Cargo.lock') }}
-        restore-keys: wasm-${{ runner.os }}-
+        workspaces: crates/symphonia-wasm
