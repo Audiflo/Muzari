@@ -7,9 +7,8 @@ automerge_label = "automerge"
 delete_branch_on_merge = true
 
 [update]
-# Keeps PR branches up to date with the base branch automatically
 always = false
-require_automerge_label = true
+ignored_usernames = ["dependabot"]
 
 [approve]
 # Automatically approve PRs from trusted bots like Dependabot
