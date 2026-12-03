@@ -2,17 +2,6 @@ name: autofix.ci
 
 on:
   pull_request:
-    paths:
-      - "**/*.rs"
-      - "**/*.ts"
-      - "**/*.tsx"
-      - "**/*.js"
-      - "**/*.jsx"
-      - "**/*.css"
-      - "**/*.toml"
-      - "**/*.lock"
-      - "**/package.json"
-      - "**/package-lock.json"
   push:
     branches: ["main"]
 
