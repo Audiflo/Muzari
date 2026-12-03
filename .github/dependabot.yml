@@ -16,3 +16,11 @@ updates:
     directory: "/Build/src-tauri"
     schedule:
       interval: "weekly"   
+  - package-ecosystem: "npm"
+    directory: "/packages/komorebi"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

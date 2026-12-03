@@ -20,7 +20,9 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: Build/package-lock.json 
+          cache-dependency-path: |
+            Build/package-lock.json
+            packages/komorebi/package-lock.json
 
       - name: Build Komorebi
         working-directory: packages/komorebi
@@ -74,6 +76,11 @@ jobs:
             libappindicator3-dev \
             librsvg2-dev \
             patchelf
+
+      - name: Cache Tauri cargo build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: Build/src-tauri
 
       - name: Build Desktop
         working-directory: Build
