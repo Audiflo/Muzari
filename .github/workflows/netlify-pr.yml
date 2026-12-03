@@ -24,6 +24,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            Build/package-lock.json
+            packages/komorebi/package-lock.json
 
       - name: Build Komorebi
         working-directory: packages/komorebi
