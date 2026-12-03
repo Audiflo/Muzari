@@ -74,7 +74,7 @@
   },
   "devDependencies": {
     "tsdown": "^0.15.7",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "dependencies": {
     "@nisoku/satori": "^0.1.3"
