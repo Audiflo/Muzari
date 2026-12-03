@@ -2,7 +2,8 @@ name: Create single file build
 
 on:
   push:
-    branches: ["*"]
+    branches: ["main","develop"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -24,7 +25,9 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: Build/package-lock.json 
+          cache-dependency-path: |
+            Build/package-lock.json
+            packages/komorebi/package-lock.json
 
       - name: Build Komorebi
         working-directory: packages/komorebi
