@@ -91,7 +91,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "cloc": "^2.11.0",
     "cross-env": "^10.1.0",
-    "eslint": "^9.39.5",
+    "eslint": "^10.0.0",
     "eslint-plugin-react": "^7.37.5",
     "i18next-parser": "^9.4.0",
     "jest": "^30.5.2",
