@@ -79,7 +79,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@babel/plugin-transform-runtime": "^7.29.0",
+    "@babel/plugin-transform-runtime": "^8.0.0",
     "@tauri-apps/cli": "^2.12.3",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
